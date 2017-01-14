@@ -32,6 +32,12 @@ Unzip the package to `~/.SillyTranslate`, it should be detected next time you st
 
 其中顶层文件的命名应以翻译包名字为前缀以减低名字冲突的机会。
 
+## Prolog规则文件
+
+规则文件是一个Prolog文件，其中至少定义了谓词`translate/2`，`translate(X,Y)`表示句子X可翻译成Y。其中句子X表示为一个整数列表，各整数依次对应于输入的翻译过的词；句子Y表示为一个由整数或整数列表组成的列表，依次表示句子的成分：
+- 整数n表示引用句子X的相应词，`text(n,X)`为真当且仅当X为该词的Unicode数组，`性质(n)`为真当且仅当该词有指定性质
+- 整数列表则表示一个字符串的Unicode数组（因为一些Prolog引擎不原生支持Unicode，故出此下策）
+
 # 使用翻译包
 
 把翻译包解压到`~/.SillyTranslate`即可，下次启动SillyTranslate就会被发现。
