@@ -5,7 +5,7 @@
 1. Ensure that [Java SE 8 Runtime environment（JRE）](http://www.oracle.com/technetwork/java/javase/downloads/index.html) is installed.
 2. Download SillyTranslate
 3. Unzip the downloaded file
-4. Double click `SillyTranslate.jar`
+4. Double click `SillyTranslate.jar`(In some system you may need to mark it executable)
 
 ## Choose a translation package
 
@@ -51,7 +51,7 @@
 1. 先确保你的机器安装了[Java SE 8或以上运行时环境（JRE）](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 2. 下载SillyTranslate压缩包
 3. 把压缩包解压
-4. 双击SillyTranslate.jar文件即可启动SillyTranslate
+4. 双击SillyTranslate.jar文件即可启动SillyTranslate(在一些系统，可能要先把它设为可执行)
 
 ## 选择翻译包
 
